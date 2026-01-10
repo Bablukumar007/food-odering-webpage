@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodjs</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"/>
+  </head>
+  <body>
+    <div class="container">
+        <header>
+            <div class="logo">Foodjs</div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Gallery</a></li>
+                </ul>
+            </nav>
+
+
+            <div class="buttons">
+                <button class="btn">Sign in</button>
+                <button class="btn btn-primary">Sign up</button>
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+            </div>
+            
+        </header>
+        
+        <main>
+            <section class="hero">
+
+                <div class="hero-text">
+                    <h1>Order your best food anytime</h1>
+                    <p>Hey, Our delicious food is waiting for you,
+                        we are always near to you with fresh item of food.
+                    </p>
+                    <button class="btn btn-primary">Learn more</button>
+                </div>
+                <div class="hero-image">
+                    <img src="11.png" alt="delicious food " id="heroImage">
+                </div>
+
+            </section>
+            <section class="popular-dishes">
+
+                <h2>Popular Dishes</h2>
+                <div class="dishes" >
+                    <div class="dish" data-img="15.png">
+                       <img src="15.png" alt="burger"> 
+                       <p>Combination vegies</p>
+                       <span class="price">₹150.00</span>
+                       <button class="add-to-cart" data-name="burger" data-price="₹150.00">
+                        <i class="fas fa-plus"></i>
+                       </button>
+                       
+                    </div>
+
+                    <div class="dish" data-img="2.png">
+                       <img src="2.png" alt="burger"> 
+                       <p>Veg cheese Burger</p>
+                       <span class="price">₹60.00</span>
+                       <button class="add-to-cart" data-name="burger" data-price="₹60.00">
+                        <i class="fas fa-plus"></i>
+                       </button>
+                       
+                    </div>
+
+                    <div class="dish" data-img="4.png">
+                       <img src="4.png" alt="burger"> 
+                       <p>Manchurian</p>
+                       <span class="price">₹80.00</span>
+                       <button class="add-to-cart" data-name="burger" data-price="₹80.00">
+                        <i class="fas fa-plus"></i>
+                       </button>
+                       
+                    </div>
+
+                    <div class="dish" data-img="5.png">
+                       <img src="5.png" alt="burger"> 
+                       <p>Franch fries</p>
+                       <span class="price">₹70.00</span>
+                       <button class="add-to-cart" data-name="burer" data-price="₹70.00">
+                        <i class="fas fa-plus"></i>
+                       </button>
+                       
+                    </div>
+
+                    <div class="dish" data-img="6.png">
+                       <img src="6.png" alt="burger"> 
+                       <p>Noodels</p>
+                       <span class="price">₹120.00</span>
+                       <button class="add-to-cart" data-name="buger" data-price="₹120.00">
+                        <i class="fas fa-plus"></i>
+                       </button>
+                       
+                    </div>
+
+                    <div class="dish" data-img="8.png">
+                       <img src="8.png" alt="burger"> 
+                       <p>Momo</p>
+                       <span class="price">₹70.00</span>
+                       <button class="add-to-cart" data-name="brger" data-price="₹70.00">
+                        <i class="fas fa-plus"></i>
+                       </button>
+                       
+                    </div>
+
+                    <div class="dish" data-img="14.png">
+                       <img src="14.png" alt="burger"> 
+                       <p>Paneer chilli</p>
+                       <span class="price">₹120.00</span>
+                       <button class="add-to-cart" data-name="burgr" data-price="₹120.00">
+                        <i class="fas fa-plus"></i>
+                       </button>
+                       
+                    </div>
+
+                    <div class="dish" data-img="13.png">
+                       <img src="13.png" alt="burger"> 
+                       <p>Paneer biryani</p>
+                       <span class="price">₹160.00</span>
+                       <button class="add-to-cart" data-name="bger" data-price="₹160.00">
+                        <i class="fas fa-plus"></i>
+                       </button>
+                       
+                    </div>
+                    
+
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
